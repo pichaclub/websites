@@ -1,0 +1,109 @@
+ html , body{
+                margin: 0;
+            }
+            header{
+                background-color: beige;
+                height: 100px;
+                position: fixed;
+                top:0;
+                width: 100%;
+
+            }
+            h1{
+                text-align: center;
+            }
+            ul{
+                list-style-type: none;
+            }
+            li{
+                display: inline;
+                padding-right: 15px;
+            }
+            .logo{
+                width: 60px;
+                height: auto;
+                margin: 15px;
+                float: left;
+            }
+            .menu{
+                font-size: 18px;
+                font-weight: bold;
+                float:right;
+            }
+            .menu li a{
+                color: darkblue;
+                text-decoration: none;
+            }
+            .imagetop{
+                background-image: url('2 (2).png');
+                height: 400px;
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-position: top;
+                background-attachment: fixed;
+            }
+            .imagebottom{
+                background-image: url('3.png');
+                height: 400px;
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-position: bottom;
+                background-attachment: fixed;
+            }
+
+            .text{
+                padding: 100px 40px ;
+
+            }
+            .active a{
+                color: darkgreen !important;
+                text-decoration: underline !important;
+            }
+            .menu li a:hover{
+                color: chocolate;
+                font-size: 20px;
+                cursor:grabbing;
+            }
+            .cart{
+              box-shadow: 0 4px 8px 0 rgba(6, 6, 6, 0.5);
+                display:grid;
+                border-radius: 5px;
+               
+            }
+            .cart img{
+                width: 100%;
+            }
+            .soton{
+                float:left;
+                width: 29%;
+                margin: 2%;
+            }
+            .fazayematn{
+                font-size: 25px;
+                padding: 20px;
+                margin: 15px;
+                text-align: center;
+            }
+            .btn{
+                background-color: blueviolet;
+                border:none;
+                color: aliceblue;
+                padding: 10px 15px;
+                margin: 20px 15px;
+                border-radius: 5px;
+                font-size: 20px;
+
+            }
+            @media only screen  and (max-width:600px){
+                .soton{
+                    width: 100%;
+                }
+                body{
+                    font-size: 20px;
+                }
+                h1{
+                    display: none;
+                }
+                
+            }
+
